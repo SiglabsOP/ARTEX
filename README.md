@@ -5,6 +5,8 @@
 SIGLABS Preservation fork of Artex to help others patch their systems regularly. The irony, as always: to patch against the attacks, we have to use the same tool to patch ourselves.
 peterdeceuster.uk
 
+For law enforcement, banks, entrepreneurs and who ever in need of patching themselves.
+
 # ARTEX 
 
 **Autonomous penetration testing that keeps its receipts.**
